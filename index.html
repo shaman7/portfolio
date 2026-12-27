@@ -3,10 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>shaman7 — проекты · Portfolio v5 Preview</title>
-<meta name="description" content="Портфолио shaman7: проекты с отдельными обзорными страницами без публикации исходников приватных репозиториев." />
-  <meta name="robots" content="noindex,nofollow" />
+  <title>shaman7 — витрина проектов</title>
+<meta name="description" content="Витрина проектов shaman7: 18 инженерных проектов, ESP32, умный дом, автоматизация, веб-интерфейсы и демонстрации." />
   <meta name="theme-color" content="#0d1117" />
+  <link rel="canonical" href="https://shaman7.github.io/portfolio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="shaman7 — витрина проектов" />
+  <meta property="og:description" content="18 инженерных проектов: ESP32, умный дом, MQTT, автоматизация и веб-интерфейсы." />
+  <meta property="og:url" content="https://shaman7.github.io/portfolio/" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <style>
     :root {
@@ -834,12 +838,12 @@
         <a href="#public">Публичные</a>
         <a href="#private">Приватные</a>
         <a href="#stack">Стек</a>
-        <a class="nav-github" href="https://github.com/shaman7" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="nav-github" href="https://github.com/shaman7?tab=repositories" target="_blank" rel="noopener">Исходники ↗</a>
       </nav>
     </div>
   </header>
 
-  <main id="top"><div class="wrap" style="padding-top:16px"><div class="v5-preview">PORTFOLIO V5 · ЭКСПЕРИМЕНТАЛЬНЫЙ ПРОСМОТР</div><p style="color:var(--muted);font-size:.88rem;margin:-8px 0 0">Интерактивный каталог: каждый проект открывается в отдельной браузерной DEMO-странице.</p></div>
+  <main id="top"><div class="wrap" style="padding-top:16px"><div class="v5-preview">PORTFOLIO V5 · ВИТРИНА ПРОЕКТОВ</div><p style="color:var(--muted);font-size:.88rem;margin:-8px 0 0">18 пронумерованных проектов: описания, оригинальные интерфейсы, изолированные DEMO и переходы к исходникам.</p></div>
     <!-- ================= HERO ================= -->
     <section class="hero wrap" aria-labelledby="hero-title">
       <div>
@@ -851,11 +855,11 @@
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#public">Смотреть проекты ↓</a>
-          <a class="btn btn-ghost" href="https://github.com/shaman7" target="_blank" rel="noopener">Профиль на GitHub ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/shaman7?tab=repositories" target="_blank" rel="noopener">Исходники и разработка ↗</a>
         </div>
         <div class="stats" role="list">
-          <div class="stat" role="listitem"><b>17</b><span>проектов</span></div>
-          <div class="stat" role="listitem"><b>2</b><span>публичных</span></div>
+          <div class="stat" role="listitem"><b>18</b><span>проектов</span></div>
+          <div class="stat" role="listitem"><b>3</b><span>публичных</span></div>
           <div class="stat" role="listitem"><b>15</b><span>приватных</span></div>
           <div class="stat" role="listitem"><b>ESP32 · Python · JS</b><span>основной стек</span></div>
         </div>
@@ -1196,6 +1200,36 @@
           </div>
         </article>
 </div>
+    </section>
+
+    <!-- ================= PROJECT 18 ================= -->
+    <section id="start-platform" class="wrap" aria-labelledby="start-title">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker">// universal esp firmware foundation</div>
+          <h2 id="start-title">Стартовая платформа</h2>
+          <p>Базовый проект для будущих ESP32-разработок. START развивается отдельно и станет основой новых устройств и прошивок.</p>
+        </div>
+        <span class="count-pill">Проект 18</span>
+      </div>
+      <div class="private-grid">
+        <article class="project reveal" data-project-url="projects-v5/start/index.html" role="link" tabindex="0" aria-label="Открыть описание проекта 18: START — универсальная ESP32-платформа">
+          <div class="thumb">
+            <img src="assets/start.svg" alt="ESP32 starter platform: плата микроконтроллера и веб-панель управления" loading="lazy" width="640" height="400" />
+            <div class="badges"><span class="badge project-number">ПРОЕКТ 18</span><span class="badge public">public</span><span class="badge mono">v0.4.0 · dev</span></div>
+          </div>
+          <div class="body">
+            <h3><span class="num">ПРОЕКТ 18</span>START — Universal ESP32 Platform</h3>
+            <p class="tagline">Универсальная основа для ESP32-проектов: Wi-Fi manager, защищённая веб-панель, HTTP API, OTA, конфигурация и подключаемые модули. Развивается как отдельный эталонный репозиторий.</p>
+            <ul class="features">
+              <li>Отдельный репозиторий и независимое версионирование</li>
+              <li>Профили ESP32-C3 и ESP32 CYD</li>
+              <li>Постепенное формирование общего ядра для следующих проектов</li>
+            </ul>
+            <div class="tags"><span class="tag">ESP32</span><span class="tag">PlatformIO</span><span class="tag">Arduino</span><span class="tag">Wi-Fi</span><span class="tag">OTA</span><span class="tag">HTTP API</span></div>
+          </div>
+        </article>
+      </div>
     </section>
 
     <!-- ================= STACK ================= -->
