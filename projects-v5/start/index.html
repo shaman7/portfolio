@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Проект 18 — START · Universal ESP32 Platform</title>
+  <meta name="description" content="START — отдельный эталонный репозиторий универсальной ESP32-платформы shaman7.">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="canonical" href="https://shaman7.github.io/portfolio/projects-v5/start/">
+  <style>
+    :root{color-scheme:dark;--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--blue:#58a6ff;--green:#39d353}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 420px at 12% 0%,#1f6feb25,transparent 65%),var(--bg);color:var(--text);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(100% - 32px,980px);margin:auto}
+    header{border-bottom:1px solid var(--line);background:#0d1117e8}header .wrap{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{font:700 14px ui-monospace,monospace;color:var(--text)}main{padding:36px 0 60px}
+    .eyebrow,.num{font:700 12px ui-monospace,monospace;letter-spacing:.12em;color:var(--green)}
+    h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.05;letter-spacing:-.05em;margin:12px 0}
+    .lead{max-width:760px;color:#c9d1d9;font-size:1.08rem}.panel{background:linear-gradient(145deg,#161b22,#10151c);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--text);font-weight:650}.btn.primary{background:#1f6feb;border-color:#1f6feb;color:white}
+    h2{font-size:1.2rem;margin:0 0 12px}.muted{color:var(--muted)}ul{padding-left:20px;margin:8px 0}li{margin:6px 0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{background:#0d131b;border:1px solid var(--line);border-radius:11px;padding:14px}.tile b{display:block;margin-bottom:5px}
+    .status{display:inline-block;border:1px solid #d2992255;color:#e3b341;border-radius:99px;padding:4px 9px;font-size:12px;font-weight:700}
+    footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:13px}
+    @media(max-width:650px){.grid{grid-template-columns:1fr}.panel{padding:16px}header .wrap{align-items:flex-start;padding:12px 0;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../../index.html">shaman7 / PORTFOLIO V5</a><a href="../../index.html">← Все проекты</a></div></header>
+<main class="wrap">
+  <div class="eyebrow">ПРОЕКТ 18 · ESP32 FOUNDATION</div>
+  <h1>START</h1>
+  <p class="lead">Универсальная стартовая платформа для будущих ESP32-проектов. Это отдельный самостоятельный репозиторий, который мы будем последовательно оттачивать до утверждённого эталона. Новые проекты смогут наследовать его проверенное ядро, настройки и общие модули.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/shaman7/START" target="_blank" rel="noopener">Открыть исходники START ↗</a>
+    <a class="btn" href="https://github.com/shaman7/START/pull/1" target="_blank" rel="noopener">Разработка v0.4.0 ↗</a>
+    <a class="btn" href="../../index.html">← Витрина проектов</a>
+  </div>
+  <section class="panel">
+    <div class="num">CURRENT DEVELOPMENT</div>
+    <h2>Версия 0.4.0 · укрепление ядра</h2>
+    <span class="status">В разработке · требуется проверка сборки</span>
+    <p>Текущий этап сосредоточен на базовой надёжности и безопасности: HTTP Basic Authentication для панели и API, локальное хранение секретов, асинхронное сканирование Wi-Fi, восстановление STA/AP и сохранение имени устройства в NVS.</p>
+  </section>
+  <section class="panel">
+    <h2>Профили оборудования</h2>
+    <div class="grid">
+      <div class="tile"><b>ESP32-C3</b><span class="muted">PlatformIO · Arduino framework</span></div>
+      <div class="tile"><b>ESP32-2432S028 · CYD</b><span class="muted">320×240 · TFT_eSPI · сенсорный экран</span></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>Базовые возможности</h2>
+    <ul>
+      <li>Wi-Fi STA/AP manager с сохранёнными сетями и восстановлением подключения.</li>
+      <li>Веб-панель и HTTP API: статус, конфигурация, Wi-Fi scan, сохранённые сети.</li>
+      <li>OTA upload и перезагрузка с обязательной HTTP Basic Authentication.</li>
+      <li>Локальные секреты в исключённом из Git файле; реальные пароли не хранятся в репозитории.</li>
+      <li>Разделение общего ядра и будущих подключаемых модулей: MQTT, BLE, GPIO, датчики и дисплеи.</li>
+    </ul>
+  </section>
+  <section class="panel">
+    <h2>Статус проверок</h2>
+    <ul>
+      <li>Статический аудит ключевых изменений: PASS.</li>
+      <li>PlatformIO build для ESP32-C3 и CYD: пока не подтверждён.</li>
+      <li>Испытания на реальном оборудовании, OTA и восстановление после сбоя питания: не выполнены.</li>
+    </ul>
+    <p class="muted">HTTP Basic Authentication не шифрует трафик. Не публиковать панель и OTA в открытый интернет без HTTPS/VPN.</p>
+  </section>
+</main>
+<footer><div class="wrap">© shaman7 · Portfolio v5 · Project 18 START · Исходники живут отдельно в shaman7/START.</div></footer>
+</body>
+</html>
