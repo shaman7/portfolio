@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<meta name="description" content="Meter Control v1.1.0 — автономное приложение для учёта показаний газа, электричества и воды.">
+<title>Проект 19 — Meter Control · Portfolio v5</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--p:#161b22;--p2:#1c2129;--b:#30363d;--s:#21262d;--t:#e6edf3;--m:#8b949e;--blue:#58a6ff;--green:#39d353;--max:1080px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(850px 420px at 10% 0%,#58a6ff26,transparent 65%),radial-gradient(700px 380px at 95% 8%,#39d35318,transparent 60%),var(--bg);color:var(--t);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(100% - 32px,var(--max));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0d1117e8;backdrop-filter:blur(12px);border-bottom:1px solid var(--s)}header .wrap{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:700 1rem ui-monospace,monospace;color:var(--t)}.brand b,.kicker,.num{color:#7ee787}.back,.crumb{color:var(--m);font-size:.84rem}
+main{padding:26px 0 55px}.crumb{margin-bottom:15px}.hero,.panel{border:1px solid var(--b);border-radius:17px;background:linear-gradient(145deg,#161b22f5,#0d1117f5)}
+.hero{padding:25px;margin-bottom:16px}.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.pill{font-size:.67rem;font-weight:750;letter-spacing:.06em;padding:5px 9px;border:1px solid var(--b);border-radius:99px;color:var(--m)}.pill.public{color:#7ee787;border-color:#39d35366}.pill.version{color:#79c0ff;border-color:#58a6ff66}
+.num{font:.75rem ui-monospace,monospace;letter-spacing:.13em;margin-bottom:6px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:0 0 12px}.intro{color:#c9d1d9;max-width:850px;margin:0}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:41px;padding:8px 14px;border:1px solid var(--b);border-radius:10px;color:var(--t);background:var(--p);font:650 .87rem inherit}.btn.primary{background:linear-gradient(135deg,#1f6feb,#238636);color:white;border:0}
+.panel{padding:20px;margin-bottom:15px}.head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:16px}.head h2{margin:3px 0;font-size:1.22rem}.head p{margin:0;color:var(--m);font-size:.85rem}.kicker{font:.73rem ui-monospace,monospace}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.shot{margin:0;border:1px solid var(--b);border-radius:12px;overflow:hidden;background:#090d12}.shot:first-child{grid-column:1/-1}.shot img{display:block;width:100%;height:auto}.shot figcaption{padding:10px 12px;font-size:.82rem}.shot figcaption span{display:block;color:var(--m);font-size:.72rem}
+.columns{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,.7fr);gap:14px}.panel h3{margin:0 0 8px;font-size:1rem}.panel p,.panel li{color:#c9d1d9}.panel ul{padding-left:19px;margin:8px 0}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{display:inline-flex;padding:4px 9px;border:1px solid var(--b);border-radius:99px;background:var(--p2);font-size:.75rem;color:#c9d1d9}
+.note{border-left:3px solid #d29922;padding:10px 13px;background:#d2992212;border-radius:8px;color:#e6c875;font-size:.82rem;margin-top:14px}
+@media(max-width:760px){.wrap{width:min(100% - 22px,var(--max))}.hero,.panel{padding:15px;border-radius:13px}.head{display:block}.gallery,.columns{grid-template-columns:1fr}.shot:first-child{grid-column:auto}.actions{display:grid}.btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../../index.html"><b>shaman7</b> / portfolio v5</a><a class="back" href="../../index.html">← Все проекты</a></div></header>
+<main class="wrap">
+<div class="crumb"><a href="../../index.html">Портфолио v5</a> / Проект 19</div>
+<section class="hero">
+<div class="top"><span class="pill public">PUBLIC PROJECT</span><span class="pill version">v1.1.0</span><span class="pill">HTML · JAVASCRIPT</span></div>
+<div class="num">ПРОЕКТ 19</div>
+<h1>Meter Control</h1>
+<p class="intro">Автономное веб-приложение для учёта показаний коммунальных счётчиков. В одном интерфейсе — газ, электричество и вода, расчёт расхода и стоимости, история тарифов, фотографии счётчиков, OCR с подтверждением, аналитика и синхронизация с Google Sheets.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/shaman7/Meter-Control" target="_blank" rel="noopener">Открыть репозиторий ↗</a>
+<a class="btn" href="https://github.com/shaman7/Meter-Control/blob/main/src/current/Meter-Control.html" target="_blank" rel="noopener">Исходный HTML v1.1.0 ↗</a>
+<a class="btn" href="https://github.com/shaman7/Meter-Control/tree/main/releases" target="_blank" rel="noopener">Архив версий ↗</a>
+</div>
+</section>
+<section class="panel">
+<div class="head"><div><div class="kicker">// interface gallery</div><h2>Экраны приложения</h2><p>Основные разделы Meter Control v1.1.0.</p></div></div>
+<div class="gallery">
+<figure class="shot"><img src="screens/dashboard.svg" alt="Главная панель Meter Control: расходы и карточки счётчиков"><figcaption>Главная панель<span>Месячные расходы, показания газа, электричества и воды.</span></figcaption></figure>
+<figure class="shot"><img src="screens/add-reading.svg" alt="Форма добавления показания, фото и OCR"><figcaption>Новое показание и OCR<span>Фото счётчика, распознавание и ручное подтверждение результата.</span></figcaption></figure>
+<figure class="shot"><img src="screens/history-analytics.svg" alt="История показаний и аналитика"><figcaption>История и аналитика<span>Фильтры по счётчикам и периодам, графики расхода.</span></figcaption></figure>
+</div>
+<div class="note">Иллюстративные превью интерфейса, подготовленные по исходной HTML-разметке приложения. Значения на изображениях демонстрационные; это не снимки реальной базы пользователя и не подтверждение работы подключённых сервисов.</div>
+</section>
+<section class="columns">
+<div>
+<section class="panel"><h3>Возможности</h3><ul>
+<li>Учёт газа, электричества и воды (единый тип «Вода»).</li>
+<li>Расчёт расхода и стоимости за месяц.</li>
+<li>История показаний и тарифов с перерасчётом связанных записей.</li>
+<li>Фото счётчиков, кадрирование и проверка дубликатов.</li>
+<li>AI/OCR с обязательной проверкой и подтверждением перед сохранением.</li>
+<li>Экспорт JSON/CSV и импорт JSON с предварительным просмотром.</li>
+<li>Аналитика за 6, 12 и 24 месяца.</li>
+<li>Локальное хранение в IndexedDB и очередь синхронизации Google Sheets.</li>
+</ul></section>
+<section class="panel"><h3>Структура разработки</h3><p>Текущий исходник находится в <code>src/current/</code>, неизменяемые снимки выпусков — в <code>releases/</code>, Google Apps Script — в <code>backend/</code>, техническая документация — в <code>docs/</code>.</p><p><a href="https://github.com/shaman7/Meter-Control/blob/main/README.md" target="_blank" rel="noopener">README проекта ↗</a> · <a href="https://github.com/shaman7/Meter-Control/blob/main/CHANGELOG.md" target="_blank" rel="noopener">История изменений ↗</a></p></section>
+</div>
+<aside>
+<section class="panel"><h3>Технологии</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">IndexedDB</span><span class="tag">Google Apps Script</span><span class="tag">OCR</span><span class="tag">JSON / CSV</span></div></section>
+<section class="panel"><h3>Релиз</h3><p><b>v1.1.0</b> — текущая версия, опубликованная в архиве проекта.</p><p><a href="https://github.com/shaman7/Meter-Control/tree/main/releases/v1.1.0" target="_blank" rel="noopener">Открыть релиз v1.1.0 ↗</a></p></section>
+</aside>
+</section>
+</main>
+</body>
+</html>
